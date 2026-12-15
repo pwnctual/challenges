@@ -6,5 +6,12 @@
   },
   "containerUser": "hacker",
   "remoteUser": "hacker",
-  "updateRemoteUserUID": false
+  "updateRemoteUserUID": false,
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.cwd": "/home/hacker"
+      }
+    }
+  }
 }
