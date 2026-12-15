@@ -10,11 +10,22 @@
   "updateRemoteUserUID": false,
   "customizations": {
     "vscode": {
+      "extensions": [
+        "-GitHub.copilot",
+        "-GitHub.copilot-chat"
+      ],
       "settings": {
         "terminal.integrated.cwd": "/home/hacker",
         "files.exclude": {
           "**/.*": true
-        }
+        },
+        "workbench.startupEditor": "none",
+        "workbench.welcomePage.walkthroughs.openOnInstall": false,
+        "chat.disableAIFeatures": true,
+        "github.copilot.enable": {
+          "*": false
+        },
+        "terminal.integrated.initialHint": false
       }
     }
   }
