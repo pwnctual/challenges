@@ -1,6 +1,9 @@
 {
   "name": "pwnctual",
   "image": "ghcr.io/pwnctual/challenges:latest",
+  "features": {
+    "ghcr.io/devcontainers/features/sshd:1": {}
+  },
   "containerUser": "hacker",
   "remoteUser": "hacker",
   "updateRemoteUserUID": false
