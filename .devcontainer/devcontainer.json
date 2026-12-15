@@ -11,7 +11,10 @@
   "customizations": {
     "vscode": {
       "settings": {
-        "terminal.integrated.cwd": "/home/hacker"
+        "terminal.integrated.cwd": "/home/hacker",
+        "files.exclude": {
+          "**/.*": true
+        }
       }
     }
   }
