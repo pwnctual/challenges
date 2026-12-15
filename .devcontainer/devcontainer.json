@@ -25,7 +25,8 @@
         "github.copilot.enable": {
           "*": false
         },
-        "terminal.integrated.initialHint": false
+        "terminal.integrated.initialHint": false,
+        "security.workspace.trust.enabled": false
       }
     }
   }
