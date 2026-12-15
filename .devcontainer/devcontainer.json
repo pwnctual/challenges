@@ -1,6 +1,7 @@
 {
   "name": "pwnctual",
   "image": "ghcr.io/pwnctual/challenges:latest",
+  "workspaceFolder": "/home/hacker",
   "features": {
     "ghcr.io/devcontainers/features/sshd:1": {}
   },
